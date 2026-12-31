@@ -70,7 +70,7 @@ feature_row4:
     btn_label: "Read More"
     btn_class: "btn--primary"
 ---
-**This site is an archive; everything is generally retained as it was when VJ Kapur left office in January 2027, with the exception of [the inventory page](inventory) for recording historical knowledge.** For information from the current Commissioner, which will be Latoyia Allen from January 2027 on, visit [anc5c07.com](https://anc5c07.com).
+**This site is an archive; everything is generally retained as it was when VJ Kapur left office in January 2027, with the exception of [the inventory page](inventory) for recording historical context as needed.** For information from the current Commissioner, which will be Latoyia Allen from January 2027 on, visit [anc5c07.com](https://anc5c07.com).
 {: .notice--danger}
 {% include feature_row %}
 

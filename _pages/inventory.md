@@ -62,10 +62,8 @@ projects:
 
 **It has been an honor to represent Single-Member District 5C07 for the past four years. I did not run for re-election in 2026, and Commissioner-elect Latoyia Allen will take office in January 2027.** I have full confidence in her to continue the important work of advancing investments in our community, managing the affairs of ANC 5C, and helping constituents navigate DC agencies as a new Mayor takes office and both the Council and our Commission welcome many new members.
 
-Being an ANC Commissioner is consequential work, and we should take seriously both who holds the office and how we support and/or challenge them. I often hear the position described as powerless or thankless; in my experience, it is absolutely neither. When even basic investments in housing and infrastructure are politically contentious, progress depends on elected representatives using their mandate to exercise informed, independent judgment and act decisively in the long-term interests of the community. And while the job may not pay in money, helping make our neighborhood safer and more livable for my family and my neighbors has been a reward no salary could replace.
+I've set up this page to give me a place to record historical context as topics come up, in the hope that it will be useful to future Commissioners and other advocates.
 
-To that end, I want to preserve a record of **what we accomplished, how it happened, what failed, and what comes next.** I hope it will help carry the work forward, revive some projects we have yet to finish, and inspire others to take up work of their own. I also remain ready to help future Commissioners and other advocates—and to step back into this or another role—as the never-ending project of helping our neighborhood and city live up to their full potential continues.
-
-*This page is a work in progress. Last updated {{ page.last_modified_at | date: "%B %-d, %Y" }}.*
+*Last updated {{ page.last_modified_at | date: "%B %-d, %Y" }}.*
 
 {% include inventory/archive.html %}
