@@ -82,7 +82,7 @@ feature_row4:
         </div>
       <div class="archive__item-body">
           <h2 class="archive__item-title" style="margin-top: 0em">5C07 newsletter archive</h2>
-          <p>Read Commissioner VJ Kapur’s 19 neighborhood updates from February 2023 through January 2027.</p>
+          <p>These are preserved from Mailchimp dispatches during Former Commissioner Kapur's tenure</p>
           <a href="{{ '/newsletters/' | relative_url }}" class="btn btn--primary">Browse newsletters</a>
       </div>
     </div>
